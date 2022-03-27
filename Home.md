@@ -1,1 +1,1 @@
-Welcome to the lit-async-ssr wiki!
+[How to update Async SSR Lit](How-to-update-Async-SSR-Lit)
