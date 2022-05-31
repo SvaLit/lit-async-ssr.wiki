@@ -1,1 +1,1 @@
-[How to update Async SSR Lit packages](How-to-update-Async-SSR-Lit)
+[How to update Async SSR Lit packages](How-to-update-Async-SSR-Lit-packages)
